@@ -19,7 +19,6 @@ class ApplicationController < ActionController::Base
     reset_session
     nil
   end
-
   def logged_in?
     current_user.present?
   end
